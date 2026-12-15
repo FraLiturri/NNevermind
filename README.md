@@ -6,8 +6,6 @@
   <img src="https://img.shields.io/github/stars/FraLiturri/NNeverMind" alt= "Stars">
 </p>
 
-<p align="center"> ⚠️ Work is still in progress; this is a temporary version.</p>
-
 <h2> 🏅 What's NNevermind? </h2>
 
 NNevermind is a customizable Neural Network with parallelised grid search and results analysis.
